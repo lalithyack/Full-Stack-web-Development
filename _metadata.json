@@ -1,0 +1,118 @@
+{
+  "hash": "1238a783",
+  "configHash": "24884534",
+  "lockfileHash": "c64fa9ca",
+  "browserHash": "3a9ee6fe",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "29a1478b",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "f38ad305",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "379ca441",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "8ecbf767",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "ab1f9594",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "e206f905",
+      "needsInterop": false
+    },
+    "react-bootstrap/Button": {
+      "src": "../../react-bootstrap/esm/Button.js",
+      "file": "react-bootstrap_Button.js",
+      "fileHash": "f2428c66",
+      "needsInterop": false
+    },
+    "react-bootstrap/Form": {
+      "src": "../../react-bootstrap/esm/Form.js",
+      "file": "react-bootstrap_Form.js",
+      "fileHash": "3d09cd24",
+      "needsInterop": false
+    },
+    "react-bootstrap/Container": {
+      "src": "../../react-bootstrap/esm/Container.js",
+      "file": "react-bootstrap_Container.js",
+      "fileHash": "e7e89b7b",
+      "needsInterop": false
+    },
+    "react-bootstrap/Nav": {
+      "src": "../../react-bootstrap/esm/Nav.js",
+      "file": "react-bootstrap_Nav.js",
+      "fileHash": "dc815676",
+      "needsInterop": false
+    },
+    "react-bootstrap/Navbar": {
+      "src": "../../react-bootstrap/esm/Navbar.js",
+      "file": "react-bootstrap_Navbar.js",
+      "fileHash": "01849c6e",
+      "needsInterop": false
+    },
+    "react-bootstrap/NavDropdown": {
+      "src": "../../react-bootstrap/esm/NavDropdown.js",
+      "file": "react-bootstrap_NavDropdown.js",
+      "fileHash": "961c6770",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-MLX4OI4E": {
+      "file": "chunk-MLX4OI4E.js"
+    },
+    "chunk-W2RTRFLU": {
+      "file": "chunk-W2RTRFLU.js"
+    },
+    "chunk-UBUTQHPK": {
+      "file": "chunk-UBUTQHPK.js"
+    },
+    "chunk-FZ3B3HKZ": {
+      "file": "chunk-FZ3B3HKZ.js"
+    },
+    "chunk-KLQVHIKL": {
+      "file": "chunk-KLQVHIKL.js"
+    },
+    "chunk-ZT7UWHM6": {
+      "file": "chunk-ZT7UWHM6.js"
+    },
+    "chunk-JGH4KQTE": {
+      "file": "chunk-JGH4KQTE.js"
+    },
+    "chunk-6UE6UMUP": {
+      "file": "chunk-6UE6UMUP.js"
+    },
+    "chunk-Z4DAYE5F": {
+      "file": "chunk-Z4DAYE5F.js"
+    },
+    "chunk-2AK5II3W": {
+      "file": "chunk-2AK5II3W.js"
+    },
+    "chunk-6NCKM4JN": {
+      "file": "chunk-6NCKM4JN.js"
+    },
+    "chunk-2WHLTL63": {
+      "file": "chunk-2WHLTL63.js"
+    }
+  }
+}
